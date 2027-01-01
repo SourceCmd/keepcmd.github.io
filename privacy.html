@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Keep Cmd</title>
+<meta name="description" content="Help with Keep Cmd: common problems, where the log is, and how to reach us.">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b2030" media="(prefers-color-scheme: dark)">
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --link: #0a6fa6; --surface: #f2f7fb; --border: #dce6ee; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0b2030; --fg: #f2f5f7; --muted: #9fb2c1; --link: #86cdf2; --surface: #233847; --border: #2e4656; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 32px; }
+  nav { display: flex; gap: 20px; font-size: 15px; margin-bottom: 40px; }
+  h1 { font-size: 32px; margin: 0 0 8px; }
+  h2 { font-size: 22px; margin: 40px 0 8px; }
+  h3 { font-size: 17px; margin: 24px 0 4px; }
+  p, li { color: var(--muted); }
+  strong { color: var(--fg); }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--link); }
+  code { font: 0.86em "SF Mono", Menlo, Consolas, monospace; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; color: var(--fg); overflow-wrap: anywhere; }
+  pre { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 8px 0 16px; }
+  pre code { background: none; border: 0; padding: 0; font-size: 14px; overflow-wrap: normal; white-space: pre; }
+  footer { max-width: 680px; margin: 0 auto; padding: 24px 16px 48px; border-top: 1px solid var(--border); font-size: 14px; }
+  footer p { margin: 4px 0; }
+</style>
+</head>
+<body>
+<main>
+  <nav><a href="./">Install</a><a href="support.html">Support</a><a href="https://loopcmd.com">Loop Cmd</a></nav>
+
+  <h1>Privacy Policy</h1>
+  <p>Effective: January 2, 2027</p>
+  <p>Keep Cmd is software you install on a computer of your own, made by Verge Labs LLC ("we", "us"). It turns that computer into a <strong>keep</strong>: a home for your AI agents and your conversations in Loop Cmd and Hearth Cmd. This policy covers Keep Cmd and this website. The Loop Cmd app and our relay (relaycmd.com) have their own policy, at <a href="https://loopcmd.com/privacy">loopcmd.com/privacy</a>.</p>
+
+  <h2>1. Your data lives on your machine</h2>
+  <ul>
+    <li><strong>We don't run your keep.</strong> Keep Cmd runs on your computer, under your account. Your agents, their files, your conversations and the sign-ins you connect are stored there, not with us.</li>
+    <li><strong>We don't receive your content.</strong> Keep Cmd doesn't send us your messages, your agents' work, your files or the contents of services you connect. There's no advertising, analytics or tracking in it.</li>
+    <li><strong>Sign-ins stay on your keep.</strong> When you connect a service, its tokens are encrypted and kept on your keep. Agents use the service through your keep; they never see the tokens.</li>
+  </ul>
+
+  <h2>2. What leaves your keep</h2>
+  <ul>
+    <li><strong>The relay.</strong> Your keep connects to our relay to deliver end-to-end encrypted messages to and from your devices and the people you talk with. What the relay holds is described in <a href="https://loopcmd.com/privacy">Loop Cmd's policy</a> ("If you run a Keep").</li>
+    <li><strong>Updates and plugins.</strong> Your keep downloads Keep Cmd updates and its plugin catalog from get.keepcmd.com, which is hosted on GitHub Pages. As with any download, GitHub sees your keep's IP address.</li>
+    <li><strong>Your AI model providers.</strong> Each agent runs an AI harness you install and sign in to yourself (such as Claude Code or Codex). What an agent works on, including what you send it and what it reads from services you connect, goes to the model provider you chose, under your account and that provider's terms. You can also use a model that runs on your own hardware.</li>
+    <li><strong>Services you connect.</strong> When you connect a service, your keep talks to that service directly, on your behalf, as your agents use it. Each connection has levels you set for each agent, and some actions always ask you first.</li>
+  </ul>
+
+  <h2>3. Google Drive</h2>
+  <p>You can connect your keep to your Google Drive. Keep Cmd asks Google only for access to <strong>the files you pick and the files your agents create</strong> (the <code>drive.file</code> permission). It can't see the rest of your Drive.</p>
+  <ul>
+    <li><strong>What's accessed.</strong> The files and folders you give your agents in Google's file picker, files your agents create, and your Google account's email address (to show which account is connected).</li>
+    <li><strong>How it's used.</strong> Only to do what you and your agents ask: reading, editing, creating, organizing and, when you approve, sharing or trashing those files. Your keep downloads a file into an agent's working folder when the agent works on it, and uploads it back when the agent saves it.</li>
+    <li><strong>Where it goes.</strong> Drive data goes to your keep, to the agents you allowed, and to the AI model providers you chose for those agents, as part of the work you asked for. It never reaches us. We don't sell it, use it for advertising, or use it to train AI models, and we don't let anyone else do so.</li>
+    <li><strong>Stopping access.</strong> You can remove a file from a connection at any time, and the keep stops using it. Disconnecting Google Drive revokes Keep Cmd's access at Google and deletes the tokens from your keep. You can also revoke Keep Cmd at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
+  </ul>
+  <p>Keep Cmd's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>4. How long things are kept</h2>
+  <p>Everything on your keep stays until you remove it: you can revoke a connection, deactivate an agent or uninstall Keep Cmd at any time. What our relay keeps, and for how long, is in <a href="https://loopcmd.com/privacy">Loop Cmd's policy</a>.</p>
+
+  <h2>5. Changes and contact</h2>
+  <p>If we change this policy we'll update this page and its date. Questions: <a href="mailto:support@vergelabs.org">support@vergelabs.org</a>.</p>
+</main>
+<footer>
+  <p>Keep Cmd is part of <a href="https://sourcecmd.com">Source Cmd</a>. Questions: <a href="mailto:support@vergelabs.org">support@vergelabs.org</a></p>
+  <p>&copy; 2026 Verge Labs LLC</p>
+</footer>
+</body>
+</html>
