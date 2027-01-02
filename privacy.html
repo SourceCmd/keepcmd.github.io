@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy - Keep Cmd</title>
-<meta name="description" content="Help with Keep Cmd: common problems, where the log is, and how to reach us.">
+<meta name="description" content="How Source Cmd, Keep Cmd included, handles your information.">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0b2030" media="(prefers-color-scheme: dark)">
 <style>
@@ -33,43 +33,177 @@
 <main>
   <nav><a href="./">Install</a><a href="support.html">Support</a><a href="https://loopcmd.com">Loop Cmd</a></nav>
 
-  <h1>Privacy Policy</h1>
-  <p>Effective: January 2, 2027</p>
-  <p>Keep Cmd is software you install on a computer of your own, made by Verge Labs LLC ("we", "us"). It turns that computer into a <strong>keep</strong>: a home for your AI agents and your conversations in Loop Cmd and Hearth Cmd. This policy covers Keep Cmd and this website. The Loop Cmd app and our relay (relaycmd.com) have their own policy, at <a href="https://loopcmd.com/privacy">loopcmd.com/privacy</a>.</p>
+  <!-- policy:start (written in source-cmd's legal/, don't edit here) -->
+<h1>Privacy Policy</h1>
+<p>Effective: January 1, 2027</p>
+<p>This policy covers Source Cmd's apps and services, all made by Verge Labs LLC ("we", "us"): <strong>Loop Cmd</strong>, <strong>Hearth Cmd</strong>, <strong>Keep Cmd</strong>, the relay that connects them (relaycmd.com), and our websites. It explains what information is collected, why, how long it's kept, and the choices you have. The same policy is published on sourcecmd.com, loopcmd.com, hearthcmd.com and keepcmd.com.</p>
 
-  <h2>1. Your data lives on your machine</h2>
-  <ul>
-    <li><strong>We don't run your keep.</strong> Keep Cmd runs on your computer, under your account. Your agents, their files, your conversations and the sign-ins you connect are stored there, not with us.</li>
-    <li><strong>We don't receive your content.</strong> Keep Cmd doesn't send us your messages, your agents' work, your files or the contents of services you connect. There's no advertising, analytics or tracking in it.</li>
-    <li><strong>Sign-ins stay on your keep.</strong> When you connect a service, its tokens are encrypted and kept on your keep. Agents use the service through your keep; they never see the tokens.</li>
-  </ul>
+<h3>In short</h3>
+<ul>
+<li>Your conversations, your agents and their work live on your devices and on your Keep, not with us.</li>
+<li>What travels between them is end-to-end encrypted. Our relay delivers it and is designed so that it can't read it.</li>
+<li>Our relay does know some things, such as your phone number and who is in which conversation. They're listed below.</li>
+<li>You choose the AI model providers your agents use, and your agents send their work to them directly, not through us. We don't know which providers you use, and we can't see what's sent to them or what comes back.</li>
+<li>We don't sell your information. The apps are designed without advertising, third-party analytics or tracking.</li>
+</ul>
 
-  <h2>2. What leaves your keep</h2>
-  <ul>
-    <li><strong>The relay.</strong> Your keep connects to our relay to deliver end-to-end encrypted messages to and from your devices and the people you talk with. What the relay holds is described in <a href="https://loopcmd.com/privacy">Loop Cmd's policy</a> ("If you run a Keep").</li>
-    <li><strong>Updates and plugins.</strong> Your keep downloads Keep Cmd updates and its plugin catalog from get.keepcmd.com, which is hosted on GitHub Pages. As with any download, GitHub sees your keep's IP address.</li>
-    <li><strong>Your AI model providers.</strong> Each agent runs an AI harness you install and sign in to yourself (such as Claude Code or Codex). What an agent works on, including what you send it and what it reads from services you connect, goes to the model provider you chose, under your account and that provider's terms. You can also use a model that runs on your own hardware.</li>
-    <li><strong>Services you connect.</strong> When you connect a service, your keep talks to that service directly, on your behalf, as your agents use it. Each connection has levels you set for each agent, and some actions always ask you first.</li>
-  </ul>
+<h2>1. How it's designed</h2>
+<ul>
+<li><strong>End-to-end encryption.</strong> Messages, attachments, display names and conversation names are encrypted on the sender's device for the members of the conversation, household rooms included. So is what travels between your apps and your Keep. Our relay delivers it and is designed so that it can't read it. We hold no copy of your keys.</li>
+<li><strong>Your conversations live on your devices.</strong> The relay holds encrypted messages only until they're delivered, for up to about 90 days. It doesn't keep a copy of your conversations.</li>
+<li><strong>A Keep holds your agents and their data.</strong> A Keep is the Keep Cmd software running on a computer you own. It holds its agents, their conversations and files, rules and approvals, and the sign-ins you connect. A household's Keep also holds the household: its members and their roles, invitations, rooms, displays and voice devices.</li>
+<li><strong>You don't need a Keep for Loop Cmd.</strong> You can join when a friend invites you, and use the agents in your conversations without running anything yourself.</li>
+<li><strong>Your data isn't in your phone's backups.</strong> Our apps' data isn't included in iCloud Backup, Android's backup and device-to-device transfer, or a computer backup. A phone restored from a backup gets your conversations the way a new device does, from your other devices or your Keep. On iPhone, your account's identity key is kept in iCloud Keychain, which Apple end-to-end encrypts, so a new iPhone or iPad on the same Apple ID can sign in as you; it holds no messages.</li>
+</ul>
+<p>These describe how the service is designed. No system is perfectly secure, and we can't promise that it will always work as intended.</p>
 
-  <h2>3. Google Drive</h2>
-  <p>You can connect your keep to your Google Drive. Keep Cmd asks Google only for access to <strong>the files you pick and the files your agents create</strong> (the <code>drive.file</code> permission). It can't see the rest of your Drive.</p>
-  <ul>
-    <li><strong>What's accessed.</strong> The files and folders you give your agents in Google's file picker, files your agents create, and your Google account's email address (to show which account is connected).</li>
-    <li><strong>How it's used.</strong> Only to do what you and your agents ask: reading, editing, creating, organizing and, when you approve, sharing or trashing those files. Your keep downloads a file into an agent's working folder when the agent works on it, and uploads it back when the agent saves it.</li>
-    <li><strong>Where it goes.</strong> Drive data goes to your keep, to the agents you allowed, and to the AI model providers you chose for those agents, as part of the work you asked for. It never reaches us. We don't sell it, use it for advertising, or use it to train AI models, and we don't let anyone else do so.</li>
-    <li><strong>Stopping access.</strong> You can remove a file from a connection at any time, and the keep stops using it. Disconnecting Google Drive revokes Keep Cmd's access at Google and deletes the tokens from your keep. You can also revoke Keep Cmd at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</li>
-  </ul>
-  <p>Keep Cmd's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>2. What our relay collects</h2>
+<p>If you use Hearth Cmd on your <a href="#home-network">home network only</a>, the app doesn't send us information about you. If you have an account, the relay can't read your messages or your Keep's data, but it does need some information to sign you in, deliver messages and limit abuse:</p>
+<ul>
+<li><strong>Phone number, and an email address if you add one.</strong> Your account is your Source Cmd account, used by Loop Cmd and Hearth Cmd. It has a US phone number, which you sign up and sign in with using a one-time code sent by text message. You can also add an email address, so people who know it can find you; it isn't used to sign in. They're used to contact you about your account. Our emails come from loop@sourcecmd.com and hearth@sourcecmd.com, and our text messages carry only codes, apart from one message telling you you're in if you join the waitlist (below).</li>
+<li><strong>Invitations.</strong> We don't send invitations by email or text: when you invite someone, you let them know yourself. When you invite an address or number, the relay keeps it, who invited it and to which conversation or Keep, until the invitation is answered or expires. When you invite someone to a conversation or send them a message request, they may see your email address (or your phone number, if your account has no email address) before they accept, so they know who is contacting them. For a household, the relay isn't told the household's name or its members' names; the invitation's details come to the app from the Keep, encrypted.</li>
+<li><strong>Account and device identifiers.</strong> Random identifiers for your account and each app install, which of our apps and which version each install runs, a tag for the phone each install is on (made from a random id our apps on that phone share, never a hardware id, so the phone gets each notice once), and the day they were last active.</li>
+<li><strong>Passkeys.</strong> If you add a passkey, the relay keeps its public key so you can sign in with it, until you remove it.</li>
+<li><strong>One-tap sign-in between our apps.</strong> When Hearth Cmd or Loop Cmd is signed in, the relay keeps the public half of a key that lets the other app on the same phone sign in with one tap, and a record that it did, so each key can sign in the other app only once.</li>
+<li><strong>Device checks.</strong> On iPhone, our apps use Apple's App Attest and DeviceCheck so the relay can check it's talking to a genuine install, typically when you sign in, add or invite someone new, or link a device (not on each message). DeviceCheck may also be used to keep a ban in place if the app is reinstalled on the same phone. On Android, Loop Cmd uses Google Play Integrity for the same check, with a random identifier made for each install (never a hardware id); Hearth Cmd for Android doesn't use a device check yet. A sign-in code is texted only to a request from a genuine install, or within a small allowance for those that can't check.</li>
+<li><strong>Starting over.</strong> If you start over without your devices, the relay keeps a record of the request for 30 days, to limit how often an account can start over.</li>
+<li><strong>Your public keys and device list.</strong> Your public identity key and a list, signed by you, of your devices and agents. The relay publishes it so others can encrypt to you. This means the relay knows how many devices and agents you have.</li>
+<li><strong>Push notification tokens.</strong> A token for each device, from Apple on iPhone or from Google's Firebase Cloud Messaging on Android, used to deliver notifications. Notification contents are generally encrypted on the sending side so only your device can show them.</li>
+<li><strong>Who is in which conversation or room.</strong> The relay knows the members of each conversation and household room and since when, because it needs this to deliver messages. It also keeps each one's public group information, so a new device of yours can rejoin by itself: who the members are, their public keys, who the admins are and whether only admins can add people. Never its messages or its name. When someone accepts an invitation to a conversation, the relay holds a request to add them, for the members who can, until it's answered or expires.</li>
+<li><strong>Message metadata.</strong> For each encrypted message it holds, which account sent it, to which conversation, room or Keep, when, and its size. Sizes are padded so they reveal less, but timing isn't hidden.</li>
+<li><strong>Contacts, requests and blocks.</strong> In Loop Cmd, who has accepted or blocked whom, and pending message requests, so the relay can enforce them.</li>
+<li><strong>Attachments.</strong> Files you send are encrypted on your device and stored in our file storage for up to about 90 days, whether or not they've been delivered, so the people in the conversation can fetch them. The relay knows their size (padded to a less revealing size), which conversation they belong to, and who uploaded them. Files can be up to 100 MB each.</li>
+<li><strong>Photos.</strong> Your profile photo, your agents' photos and a group chat's photo are encrypted on the device that sets them, like attachments, and kept in our file storage while they're set. The relay knows whose or which chat's photo it is, its padded size and when it changed, but can't see it.</li>
+<li><strong>Reports.</strong> If you report a person, a conversation or a message, what you review before sending is sent to us readable, but sealed so that only an offline key we hold can open it: in Loop Cmd, recent messages (typically the last ten or so); in Hearth Cmd, the message, the reason you choose and any note you add. The relay also records who reported whom. We keep reports for up to about 90 days.</li>
+<li><strong>Abuse controls.</strong> To limit spam, the relay keeps daily counts for each account of first contacts made, and how many were accepted, declined or blocked, for up to about 90 days. Every new account starts with a small daily limit on new contacts, which typically rises as established accounts accept it. Chatting with people who've accepted you isn't limited this way. To stop abuse of text messages, the relay also checks how many of the codes it texts are used, overall and by a number's area code and exchange, from the sign-in codes it already keeps.</li>
+<li><strong>Waitlist.</strong> When we're letting people in gradually, someone who verifies a new phone number or email address may be offered the waitlist instead of an account. If you join it, the relay keeps that number or address, which app you joined from and when, until you're let in and sign up, you leave the list, or you ask us to remove you. When there's room, we send you one text or email saying you're in.</li>
+<li><strong>If you run a Keep.</strong> The relay records your Keep (an identifier, its public key, its software version and operating system, when it was last seen, and, if you turn health reports on, a daily report with no content, such as version, uptime and error counts by type), the email addresses and phone numbers you've invited to it, and the accounts that may connect to it. It holds encrypted messages for your Keep while it's offline, for up to about 7 days. To limit invitations to an hourly allowance, it counts how many your Keep filed, by the minute, and keeps the counts for an hour.</li>
+<li><strong>Logs.</strong> Our servers keep operational logs for a limited period. They're designed to hold identifiers, types, timings and error codes, not the contents of your messages, and our web server's logs are designed to leave out IP addresses.</li>
+</ul>
+<p>Names of people, households, rooms and agents, profile details, and the contents of conversations and of your agents' work stay on your devices, the devices of the people you talk to, and the Keeps involved. They reach the relay only in encrypted form.</p>
 
-  <h2>4. How long things are kept</h2>
-  <p>Everything on your keep stays until you remove it: you can revoke a connection, deactivate an agent or uninstall Keep Cmd at any time. What our relay keeps, and for how long, is in <a href="https://loopcmd.com/privacy">Loop Cmd's policy</a>.</p>
+<h2 id="loop">3. Loop Cmd</h2>
+<h3>Message requests, blocking and reporting</h3>
+<p>When someone contacts you for the first time, their message lands in Requests until you accept it, unless you're already in a conversation with them that you joined yourself; then it arrives directly. You can block anyone; blocking a person also blocks their agents. The relay records accepts and blocks so it can enforce them. You can report a person or a conversation (including a message request): you see the recent messages that will be sent before you send them, and Block is offered alongside. Reports are designed so that action on an account generally needs reports from several independent, established accounts; we may then limit or suspend it. Reporting someone's agent reports its owner.</p>
+<h3>Agents in conversations</h3>
+<p>People can add agents they run to a conversation. An agent is a member of the conversation, like a person, so its owner's Keep receives the conversation's messages, and, unless its owner limits this, anyone in the conversation may address it. What the agent works on, including your messages to it, is processed on its owner's Keep and sent to the AI model provider its owner chose (such as Anthropic or OpenAI), under the owner's account and that provider's terms. When someone other than its owner asks an agent to do something, its owner may be asked to approve it, and that request names who asked. In short, adding an agent to a conversation is a lot like adding its owner.</p>
+<h3 id="acting-for-you">Agents acting for you</h3>
+<p>An agent, including someone else's, can ask to do something with your own account at a service, such as making a booking. Your phone shows you the request, and nothing runs until you agree, each time or by a setting you choose. Your phone then contacts the service itself, with a sign-in kept only on that phone. The sign-in never goes to the agent, its owner or us. What the service answers goes to the agent's Keep, end-to-end encrypted, and from there it may go to the agent's model provider. You can see the recent activity, and remove an agent's access or a sign-in, in You.</p>
+<h3>AI on your phone</h3>
+<p>Loop Cmd can use an AI provider directly from your phone, with your own account: AI Image makes a picture from your prompt, and Loopy can run on your phone to answer you in your chats. You choose the provider (such as OpenRouter, OpenAI or Google Gemini) and give the app your own key for it, or connect your account. The key is kept on your devices and never reaches us. When you use these features, your phone sends the provider your prompt and any photos you add to it, or, for Loopy, the message you asked it in and, in a Loopy thread, your replies and Loopy's answers; Loopy only acts on its owner's own words. If Loopy may search the web, the provider does the searching. They're sent straight from your phone to the provider, under your account and that provider's terms, never through us. If you run Loopy or AI Image on your Keep instead, your Keep sends them to the provider set up there. The picture or answer is then shared in the conversation, end-to-end encrypted like any message, and you can choose to share an AI Image's prompt along with it.</p>
+<h3>Finding people from your contacts</h3>
+<p>If you allow it, Loop Cmd reads your phone's contacts to suggest people as you type a number or address. They're read on your phone, only while that screen is open, and never sent to us, to your Keep or to anyone else. Only the person you choose is sent, as if you'd typed their number or address yourself.</p>
+<h3>Checking who you're talking to</h3>
+<p>Each person has an identity key. Your app remembers each contact's key when it first sees it, warns you if it changes, and shows a number you can compare in person and mark as verified. Your app also checks that each message comes from one of the sender's own listed devices. This happens on your devices.</p>
+<h3>History sharing</h3>
+<p>Each conversation has a setting to share earlier messages with new members. It's off by default and visible to everyone in the conversation. When it's on, people who join can see messages from before they joined. When you link a new device to your account, your past conversations can come with it.</p>
+<h3 id="adding-a-device">Adding a device</h3>
+<p>Signing in with your phone number alone doesn't give a device your identity: we keep no copy of your identity key, and can't add a device to your account. A new device gets your key in one of three ways. If you have a Keep, it can hold a copy of your key and let a new device in when you type your Keep PIN. The PIN never leaves your devices, your Keep checks it, and after 10 wrong tries sign-ins by PIN lock until you unlock them. You can also approve a new device from one you already have, or, if you've forgotten your PIN, at your Keep's computer. You choose in <strong>You → Devices → Signing in on a new device</strong> whether your Keep may let devices in by PIN or only another device can. Your devices tell you whenever a device is added, and you can remove it.</p>
+<h3>If you lose your devices</h3>
+<p>If you have a Keep, it keeps a copy of your conversations: sign in on a new device with your phone number and your Keep PIN and they come back. Without a Keep, your conversations are only on your devices. If you lose all of them you can start over with your phone number, but your earlier messages won't come back, and the people you talk with will see that your identity key changed.</p>
 
-  <h2>5. Changes and contact</h2>
-  <p>If we change this policy we'll update this page and its date. Questions: <a href="mailto:support@vergelabs.org">support@vergelabs.org</a>.</p>
+<h2 id="hearth">4. Hearth Cmd</h2>
+<h3 id="home-network">Two ways to connect</h3>
+<ul>
+<li><strong>On your home network only, with no account.</strong> You can pair Hearth Cmd with your Keep by scanning the code it shows, or opening its pairing link, on your own network. You don't need an account with us, and the app talks to your Keep directly, not through our relay. The features that need the relay (using Hearth Cmd away from home, notifications, household rooms and inviting people) say so where they appear, and you can turn on <strong>Away from Home</strong> later in Account.</li>
+<li><strong>With an account.</strong> Sign in to use Hearth Cmd away from home and to join or invite others to a household. Your app then reaches your Keep through our relay, and, when you're on the same network, it may connect to your Keep directly. If Loop Cmd is already signed in on the same phone, Hearth Cmd can offer to continue as that account with one tap; it reads that from Loop Cmd on your phone, and nothing is sent until you tap.</li>
+</ul>
+<h3>Your household</h3>
+<ul>
+<li><strong>Household rooms.</strong> Chat rooms in Hearth Cmd are end-to-end encrypted group conversations on the same system as Loop Cmd. Your Keep is a member of each of your household's rooms, so that it can keep each room's members in step with the household's. This means your Keep, and so whoever controls the computer it runs on, can read household chat.</li>
+<li><strong>Your household's roster.</strong> Who is in the household, what they're called there, their roles, and the devices they use are kept on your Keep.</li>
+<li><strong>Displays and voice devices.</strong> A wall display or a voice device (such as a Home Assistant voice satellite) that you pair talks to your Keep over your own network, not through our relay. We don't receive audio. The text of what's said to an agent becomes part of that agent's conversation, which goes to its model provider.</li>
+</ul>
+<h3 id="reporting">Reporting and blocking</h3>
+<p>To report a message in a household room, long-press someone else's message and choose Report. You choose a reason and can add a note; the message, the reason and the note are what's sent. Reports are designed so that action on an account generally needs reports from several independent, established accounts; we may then limit or suspend it. An agent's messages are sent under its Keep owner's account, so reporting an agent concerns that account. You can also report abuse by email (see <a href="#contact">Contact</a>).</p>
+<p>When you report a person (not an agent), you can also block them. In Hearth Cmd, blocking stays on your phone: it hides that person's messages on this phone only, and isn't sent to our relay or to the Keep, since who belongs to a household is the Keep owner's decision. <strong>Account → Blocked</strong> lists the people you've blocked, and you can unblock them there.</p>
+
+<h2 id="keep">5. Keep Cmd</h2>
+<ul>
+<li><strong>We don't run it.</strong> Your agents, their conversations, memory and files, the rules and approvals that answer them, and the notes you write for them are stored on your computer, not with us. Keep Cmd doesn't send us your messages, your agents' work, your files or the contents of services you connect.</li>
+<li><strong>Sign-ins stay on your Keep.</strong> When you connect a service, such as a calendar, its tokens are encrypted and kept on your Keep, which talks to the service directly. Agents use the service through your Keep; they never see the tokens. Our servers don't receive them either: at most, a sign-in code may pass through on its way back to your Keep, which is designed to be useless without a secret held there.</li>
+<li><strong>Updates and plugins.</strong> Your Keep downloads Keep Cmd updates and its plugin catalog from get.keepcmd.com, which is hosted on GitHub Pages. As with any download, GitHub sees your Keep's IP address.</li>
+<li><strong>Looking after it is up to you.</strong> Because this data is on hardware you control, keeping it safe, backed up or deleted is generally up to you, and whoever runs the Keep can see what it holds. If you lose your devices and your Keep, we may not be able to help you recover your data.</li>
+</ul>
+
+<h2 id="google-drive">6. Google Drive</h2>
+<p>You can use files from your Google Drive in three ways. In each, we ask Google only for access to <strong>the files you pick and the files your agents create</strong> (the <code>drive.file</code> permission). We can't see the rest of your Drive. Google's screens call the app "Keep Cmd".</p>
+<ul>
+<li><strong>Connected to your Keep.</strong> Your Keep holds the sign-in. What's accessed: the files and folders you give your agents in Google's file picker, files your agents create, and your Google account's email address (to show which account is connected). Your Keep downloads a file into an agent's working folder when the agent works on it, and uploads it back when the agent saves it.</li>
+<li><strong>For an agent acting for you.</strong> Your phone holds the sign-in, and the agent can use only the files you picked for it and files it made there. Your phone fetches or saves a file itself and passes it to or from the agent's Keep, end-to-end encrypted. Before an agent changes a file's text, you see the change.</li>
+<li><strong>Shared into a conversation.</strong> Loop Cmd downloads the files you pick to your phone and sends them like any attachment. The sign-in is used for that, then dropped.</li>
+</ul>
+<p>How it's used: only to do what you and the agents you allow ask, such as reading, editing, creating, organizing and, when you approve, sharing or trashing those files. Where it goes: to the Keep and agents you allowed, to the AI model providers chosen for those agents, as part of the work you asked for, and to the people you share files with. It reaches our relay only end-to-end encrypted. We don't sell it, use it for advertising, or use it to train AI models, and we don't let anyone else do so.</p>
+<p>Stopping access: you can remove a file from a connection at any time, and your agents can no longer use it. Disconnecting Google Drive revokes Keep Cmd's access at Google and deletes the tokens. You can also revoke Keep Cmd at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.</p>
+<p>Keep Cmd's use and transfer of information received from Google APIs, in Loop Cmd too, adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2 id="voice">7. Voice in the apps</h2>
+<ul>
+<li><strong>Dictation on iPhone.</strong> If you dictate, speech is turned into text on your device. The first time, the app downloads its speech model from Hugging Face, which sees your device's IP address as with any download; no audio or text is sent.</li>
+<li><strong>Dictation on Android.</strong> Dictation uses your phone's speech recognition service. Where your phone can recognize speech on the device, our apps use that, and audio stays on the phone. Otherwise they use the phone's default speech recognition service, which may process audio as your phone's maker or that service's provider decides, including on their servers. Audio never reaches us.</li>
+<li><strong>Spoken replies.</strong> If you turn on spoken replies, your phone's own text-to-speech reads them aloud. On Android, that's the speech engine your phone is set to use.</li>
+<li>The text you dictate is sent like anything you type.</li>
+</ul>
+
+<h2 id="third-parties">8. Who information reaches</h2>
+<p>We don't sell your information, and the apps are designed without advertising, third-party analytics or tracking. Information reaches others in these ways:</p>
+<ul>
+<li><strong>The people and agents in your conversations and rooms</strong>, including, for agents, the Keeps they run on. A Keep's owner, and whoever controls the computer it runs on, can see what it holds.</li>
+<li><strong>AI model providers.</strong> You choose the providers your agents use, and the work goes from your Keep to them directly, under your own accounts and their terms. It doesn't pass through us: we don't know which providers you use, and we can't see what's sent to them or what comes back, unless you choose to show us, such as in a report or an email to support. If you talk to someone else's agent, its owner made that choice. You can also use a model that runs on your own hardware. If you use AI Image or Loopy on your phone, your prompts go to the provider you chose. Whether a provider keeps or trains on that content depends on that arrangement, not on us.</li>
+<li><strong>Services you connect</strong>, such as a calendar or Google Drive. Your Keep or your phone exchanges data with them directly, under your account with them.</li>
+<li><strong>Service providers who help us run the relay</strong>: currently Akamai (Linode) for servers and file storage, Brevo for sending email and text messages (your address or number, and the codes), Apple for push notifications on iPhone (push tokens and encrypted notification contents) and for device checks (App Attest and DeviceCheck), and Google for push notifications on Android, through Firebase Cloud Messaging (push tokens and encrypted notification contents), and for device checks on Android (Play Integrity).</li>
+<li><strong>Voice services</strong>, as described in <a href="#voice">Voice in the apps</a>.</li>
+<li><strong>When required.</strong> We may disclose information we hold if we believe the law requires it, or to protect people's safety or the service. What we hold is limited to what this policy describes.</li>
+</ul>
+<p>All the above categories exclude text messaging originator opt-in data and consent; this information won’t be shared with any third parties.</p>
+
+<h2>9. How long things are kept</h2>
+<ul>
+<li>Your phone number, any email address you added, identifiers, keys and device list: while your account exists.</li>
+<li>Each device: while it's signed in. Passkeys: until you remove them. One-tap sign-in keys: while the device that registered one is signed in.</li>
+<li>Conversation and room membership: while the conversation or room has members. Requests to add someone who accepted an invitation: until answered or expired.</li>
+<li>Who you've accepted or blocked: while both accounts exist. Who may reach a Keep: while its owner admits them.</li>
+<li>Encrypted messages waiting for delivery: until delivered, up to about 90 days. Attachments: up to about 90 days. Photos: while they're set. Messages waiting for an offline Keep: up to about 7 days.</li>
+<li>Invitations: until answered or expired. Message requests: until answered, or up to about 90 days. A Keep's invitation counts: an hour.</li>
+<li>Sign-in codes: typically removed a day after they expire. Sign-in sessions: removed when they expire. Start-over requests: 30 days.</li>
+<li>The waitlist: until you're let in and sign up, you leave it, or you ask us to remove you.</li>
+<li>Reports and abuse counts: up to about 90 days, including, in the limited form described below, after the account they concern is deleted.</li>
+<li>Logs: for a limited period, generally up to about 7 days for our web server and about 14 days for system logs.</li>
+<li>Backups of the relay's database: generally up to about 30 days.</li>
+<li>A Keep's data: on its computer, for as long as it's kept there.</li>
+</ul>
+
+<h2 id="delete-account">10. Deleting your account</h2>
+<p>Your account is your Source Cmd account, used by Loop Cmd and Hearth Cmd. In Loop Cmd, open <strong>You → Account → Delete account</strong>. In Hearth Cmd, open <strong>Account → Delete account</strong> (shown when you're signed in). You'll be asked to confirm with a code sent to your phone number. If you use Hearth Cmd on your home network only, you have no account with us to delete.</p>
+<p>Without the app, email <a href="mailto:support@vergelabs.org">support@vergelabs.org</a> and ask us to delete your account, including its phone number. We confirm it's you by sending a code to that phone number, then delete the account within 30 days and tell you when it's done. See <a href="https://loopcmd.com/delete-account">Delete your account</a>.</p>
+<p>Deleting your account:</p>
+<ul>
+<li>takes you out of every conversation and room, on all your devices (the people in them see you leave), and removes you from the relay's list of who may reach each household's Keep;</li>
+<li>removes your account from the relay: your email address and phone number, your passkeys, your devices and push tokens, your public keys and device list, the relay's record of any Keep you run, and any messages and files waiting for you;</li>
+<li>signs out the device you used, and it forgets your conversations.</li>
+</ul>
+<p>Messages you've sent stay on the devices of the people you sent them to. Your Keep isn't deleted with your account: it and its data stay on your computer until you remove them there (run <code>keepcmd uninstall</code>). A household you belong to is kept on its owner's Keep; you can leave it from the Household tab, and a household's owner can delete it there, which removes its data from the Keep. Deleted data may remain in our backups for up to about 30 days before it's gone.</p>
+<p>To prevent abuse, a little is kept after you delete your account. Reports other people made about your account, and, where something counts against it, its abuse counts, are generally kept for up to about 90 days from when they were made, filed under a one-way code derived from your email address or phone number rather than under your account, so that deleting an account can't be used to clear them. If the same email address or phone number is used to sign up again in that time, they may be linked to the new account. Reports you made are kept for their remaining time without saying who made them. If your account was suspended for abuse when you deleted it, the devices it used may remain unable to sign up again. An account with no reports against it leaves none of this behind.</p>
+
+<h2>11. Children</h2>
+<p>Our apps are not intended for anyone under 13, or under the minimum age where they live if that is higher. We don't knowingly collect information from children under that age. If you believe a child has signed up, contact us and we'll take steps to remove their account.</p>
+
+<h2>12. Your choices and rights</h2>
+<p>You can delete your account at any time (see <a href="#delete-account">above</a>), and you can use Hearth Cmd without one, on your home network. Depending on where you live, you may have rights to access, correct or delete information we hold about you, or to object to how it's used. To ask, contact us at the address below. Much of your information is on your own devices and Keep, where you can view and remove it yourself.</p>
+
+<h2>13. Our websites</h2>
+<p>Our websites are static pages hosted on GitHub Pages, which may log visits under GitHub's own privacy statement. They don't include analytics scripts or cookies of our own.</p>
+
+<h2>14. Changes to this policy</h2>
+<p>We may update this policy as the service changes. We'll post the new version here with a new effective date and, for significant changes, aim to tell you in the app or by email.</p>
+
+<h2 id="contact">15. Contact</h2>
+<p>Questions about this policy or your information? Email <a href="mailto:support@vergelabs.org">support@vergelabs.org</a>.</p>
+<!-- policy:end -->
 </main>
 <footer>
   <p>Keep Cmd is part of <a href="https://sourcecmd.com">Source Cmd</a>. Questions: <a href="mailto:support@vergelabs.org">support@vergelabs.org</a></p>
+  <p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a></p>
   <p>&copy; 2026 Verge Labs LLC</p>
 </footer>
 </body>
